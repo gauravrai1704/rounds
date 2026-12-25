@@ -1,0 +1,185 @@
+# Medicolegal sections under the new laws
+subject: Forensic Medicine
+## Which Act replaced which
+- IPC became ==Bharatiya Nyaya Sanhita (BNS)==
+- CrPC became ==Bharatiya Nagarik Suraksha Sanhita (BNSS)==
+- Indian Evidence Act became ==Bharatiya Sakshya Adhiniyam (BSA)==
+- In force from ==1 July 2024==
+## BNS sections
+- Murder, punishment: ==103== (old IPC 302)
+- Death by negligence, including medical negligence: ==106(1)== (old IPC 304A)
+- Dowry death: ==80== (old IPC 304B); within ==7 years== of marriage
+- Rape, definition: ==63==; punishment: ==64== (old IPC 375, 376)
+- Hurt: ==114==; grievous hurt: ==116== (old IPC 319, 320)
+- Grievous hurt duration clause: severe pain or unable to follow ordinary pursuits for ==15 days== (was 20 days)
+## BNSS and BSA
+- Police inquest: BNSS ==194== (old CrPC 174)
+- Magistrate inquest: BNSS ==196== (old CrPC 176)
+- Medical examination of rape survivor: BNSS ==184== (old CrPC 164A)
+- Dying declaration: BSA ==26(a)== (old IEA 32(1))
+check: Examiners may still print old section numbers alongside. Check wording in the bare Acts.
+
+# Death changes and asphyxia
+subject: Forensic Medicine
+## After death
+- Algor mortis: ==cooling== of the body
+- Livor mortis: appears by about 1 hour, fixed by ==6 to 12 hours==
+- Rigor mortis: starts in ==eyelids==; in Indian summers lasts about ==24 to 36 hours==
+- First external sign of decomposition: ==greenish patch over the right iliac fossa==
+- Adipocere: ==warm, moist, airless== conditions
+- Mummification: ==hot, dry, moving air==
+- Cadaveric spasm: ==instantaneous== and cannot be produced after death
+## Lividity colours
+- Carbon monoxide: ==cherry red==
+- Cyanide: ==bright red==
+- Nitrites, aniline: ==chocolate brown==
+- Phosphorus: ==dark brown==
+## Hanging vs strangulation
+- Hanging mark: ==oblique, non-continuous, high in the neck==
+- Ligature strangulation mark: ==horizontal, continuous, below the thyroid==
+- Surest sign of antemortem hanging: ==dribbling of saliva==
+- Hyoid fracture is commonest in: ==throttling (manual strangulation)==
+- Drowning, best sign: ==fine, white, persistent froth== at mouth and nostrils
+- Diatom test: most useful from ==bone marrow==
+
+# Screening and test statistics
+subject: PSM
+## Formulas
+- Sensitivity: ==TP / (TP + FN)==; high value rules ==out== (SnNout)
+- Specificity: ==TN / (TN + FP)==; high value rules ==in== (SpPin)
+- Positive predictive value: ==TP / (TP + FP)==
+- Prevalence rises: PPV ==rises==, NPV ==falls==
+- Positive likelihood ratio: ==sensitivity / (1 - specificity)==
+- Number needed to treat: ==1 / absolute risk reduction==
+## Tests in series or parallel
+- Series testing: ==specificity== increases
+- Parallel testing: ==sensitivity== increases
+## Biases in screening
+- Lead time bias: ==earlier diagnosis looks like longer survival==
+- Length bias: screening picks up ==slow-growing disease==
+## Statistical tests
+- Two means, unpaired: ==unpaired t test==
+- Same group before and after: ==paired t test==
+- More than two means: ==ANOVA==
+- Proportions: ==chi-square==
+- Type I error (alpha): ==rejecting a true null hypothesis==
+- Power: ==1 - beta==
+
+# Study designs
+subject: PSM
+## Know the output
+- Case-control: ==odds ratio==; moves from disease to exposure; good for ==rare diseases==
+- Cohort: ==relative risk, attributable risk, incidence==; good for ==rare exposures==
+- Cross-sectional: ==prevalence==
+- Ecological: unit of study is the ==population==
+- Randomised trial: randomisation removes ==selection bias and confounding==
+## Levels of evidence
+- Top of the pyramid: ==systematic review and meta-analysis of RCTs==
+- Meta-analysis plot: ==forest plot==; publication bias seen on ==funnel plot==
+## Bias
+- Berksonian bias: ==hospital-based case-control== studies
+- Recall bias: ==case-control== studies
+- Hawthorne effect: ==behaviour changes because people know they are observed==
+flow: Name the study design
+Did the investigator assign the exposure?
+  Yes -> Experimental
+    Random allocation?
+      Yes -> Randomised controlled trial
+      No -> Quasi-experimental
+  No -> Observational
+    Is there a comparison group?
+      No -> Descriptive
+        Case report, case series
+      Yes -> Direction of study
+        Exposure to disease -> Cohort
+        Disease to exposure -> Case-control
+        Both at one time -> Cross-sectional
+
+# National immunisation schedule
+subject: PSM
+## Infant visits
+- At birth: ==BCG, OPV-0, hepatitis B birth dose==
+- Hepatitis B birth dose: within ==24 hours==
+- 6 weeks: ==OPV-1, pentavalent-1, rotavirus-1, fIPV-1, PCV-1==
+- 10 weeks: ==OPV-2, pentavalent-2, rotavirus-2==
+- 14 weeks: ==OPV-3, pentavalent-3, rotavirus-3, fIPV-2, PCV-2==
+- 9 to 12 months: ==MR-1, PCV booster==, JE-1 in endemic districts, vitamin A first dose
+- 16 to 24 months: ==MR-2, OPV booster, DPT booster-1==, JE-2 in endemic districts
+## Older children and pregnancy
+- 5 to 6 years: ==DPT booster-2==
+- 10 and 16 years: ==Td==
+- Pregnancy: ==Td-1 early, Td-2 after 4 weeks==, or one booster if vaccinated within the last 3 years
+## Practical points
+- Pentavalent contains: ==DPT, hepatitis B, Hib==
+- Most heat sensitive: ==OPV==
+- Freeze-sensitive (keep off ice): ==hepatitis B, pentavalent, DPT, Td, PCV==
+- Shake test checks for: ==freezing damage==
+- Open vial policy does not allow reuse of: ==BCG, MR, JE (live) and rotavirus== beyond the session (4 hours)
+- fIPV dose and route: ==0.1 mL intradermal==
+check: A third fIPV dose at 9 months and HPV vaccination have been added in newer schedules, with varying state roll-out. Confirm on the MoHFW site before the exam.
+
+# Red eye and glaucoma
+subject: Ophthalmology
+## Red eye clues
+- Acute angle closure: ==mid-dilated fixed pupil, hazy cornea, stony hard eye==
+- Acute iridocyclitis: ==small irregular pupil, ciliary congestion, keratic precipitates==
+- Conjunctivitis: ==vision, pupil and cornea normal==; discharge
+- Fungal ulcer: ==feathery margins, satellite lesions== after plant injury; ==natamycin==
+- Acanthamoeba: contact lens wearer, ==pain out of proportion, ring infiltrate==
+- Herpes simplex: ==dendritic ulcer==; steroids contraindicated
+## Glaucoma drugs
+- Open angle, first choice: ==prostaglandin analogue (latanoprost)==
+- Timolol avoided in: ==asthma and heart block==
+- Congenital glaucoma: ==watering, photophobia, blepharospasm==; ==goniotomy or trabeculotomy==
+- Definitive treatment of angle closure: ==laser peripheral iridotomy==, both eyes
+## Fundus
+- Central retinal artery occlusion: ==cherry red spot, cattle-truck vessels==
+- Central retinal vein occlusion: ==blood and thunder fundus==
+- Retinitis pigmentosa: ==bony spicules, attenuated arterioles, waxy disc pallor==
+flow: Painful red eye
+Vision, pupil, cornea, pressure
+  Vision normal, discharge -> Conjunctivitis
+  Mid-dilated pupil, hard eye -> Acute angle closure
+    Acetazolamide, topical timolol, analgesia
+    Pilocarpine once pressure falls
+    Laser iridotomy
+  Small irregular pupil -> Iridocyclitis
+    Topical steroid + cycloplegic
+  Fluorescein stains -> Corneal ulcer
+    Scrape for smear and culture first
+    No steroids
+
+# Hearing tests and ear disease
+subject: ENT
+## Tuning fork
+- Conductive loss: Rinne ==negative==, Weber to the ==worse== ear
+- Sensorineural loss: Rinne ==positive==, Weber to the ==better== ear
+- Commonly used fork: ==512 Hz==
+## Tympanogram
+- Type A: ==normal==
+- As: ==otosclerosis==
+- Ad: ==ossicular discontinuity==
+- B: ==fluid in the middle ear==
+- C: ==negative pressure, eustachian tube dysfunction==
+## Ear disease
+- Otosclerosis: ==Carhart notch at 2 kHz==, Schwartze sign; ==stapedotomy==
+- Meniere disease: ==episodic vertigo, fluctuating low-frequency loss, tinnitus==
+- BPPV: diagnose with ==Dix-Hallpike==, treat with ==Epley manoeuvre==
+- Cholesteatoma: ==attic perforation, foul scanty discharge==; mastoid surgery
+- Malignant otitis externa: ==Pseudomonas== in elderly diabetics
+- Vestibular schwannoma: earliest symptom ==unilateral hearing loss==; ==gadolinium MRI==
+## Nose and throat
+- Juvenile nasopharyngeal angiofibroma: ==adolescent male, epistaxis==; ==do not biopsy==
+- Epistaxis commonest site: ==Little area (Kiesselbach plexus)==
+- Epiglottitis: ==thumb sign==; croup: ==steeple sign==
+flow: Hearing loss with tuning forks
+Rinne test
+  Negative (bone better than air) -> Weber
+    Heard in the same ear -> Conductive loss
+      Examine drum and do tympanometry
+    Heard in the other ear -> Suspect false negative Rinne
+      Severe sensorineural loss
+  Positive (air better than bone) -> Weber
+    Central -> Normal, or equal loss in both ears
+    Heard in the other ear -> Sensorineural loss in the ear being tested
+      Audiometry, MRI if one-sided

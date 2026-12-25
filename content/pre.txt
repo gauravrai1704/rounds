@@ -1,0 +1,299 @@
+# Brachial plexus and nerve palsies
+subject: Anatomy
+## Plexus lesions
+- Erb palsy: roots ==C5, C6==; arm adducted, medially rotated, forearm pronated (==waiter's tip==)
+- Klumpke palsy: roots ==C8, T1==; complete claw hand, may have ==Horner syndrome==
+- Winging of scapula: ==long thoracic nerve== (C5, 6, 7) to serratus anterior
+- Burst of nerves at Erb point: ==six nerves meet at the upper trunk==
+## Nerve by injury site
+- Surgical neck of humerus: ==axillary nerve==; lost abduction 15 to 90 degrees and regimental badge sensation
+- Midshaft (spiral groove): ==radial nerve==; wrist drop, triceps largely spared
+- Supracondylar fracture, extension type: ==anterior interosseous branch of median== is the classic nerve injured
+- Medial epicondyle: ==ulnar nerve==
+- Lunate dislocation: ==median nerve==
+## Hand signs
+- Froment sign: ==adductor pollicis== weak, FPL compensates; ulnar nerve
+- Ape thumb deformity: ==median nerve==, thenar wasting
+- Cannot make OK sign: ==anterior interosseous nerve==
+- Ulnar paradox: a ==higher (proximal)== lesion gives less clawing because FDP is also paralysed
+flow: Which nerve? Upper limb motor screen
+Ask the patient to use the hand
+  Wrist drop -> Radial nerve
+    Is triceps weak too?
+      Yes -> Lesion in the axilla
+      No -> Lesion at the spiral groove
+  Finger drop only -> Posterior interosseous nerve
+    No sensory loss
+  Clawing of ring and little finger -> Ulnar nerve
+    Card test and Froment sign
+  Cannot oppose thumb -> Median nerve
+    Pointing index if lesion is high
+
+# Skull foramina
+subject: Anatomy
+## Middle cranial fossa
+- Foramen rotundum: ==maxillary nerve (V2)==
+- Foramen ovale: ==mandibular nerve, accessory meningeal artery, lesser petrosal nerve, emissary vein== (MALE)
+- Foramen spinosum: ==middle meningeal artery==
+- Superior orbital fissure: ==III, IV, V1 branches, VI and superior ophthalmic vein==
+- Optic canal: ==optic nerve and ophthalmic artery==
+## Posterior cranial fossa
+- Internal acoustic meatus: ==VII, VIII and labyrinthine artery==
+- Jugular foramen: ==IX, X, XI==, with sigmoid sinus continuing as internal jugular vein
+- Hypoglossal canal: ==XII==
+- Foramen magnum: ==spinal root of XI, vertebral arteries, lower medulla==
+## Clinical links
+- Extradural haematoma: ==middle meningeal artery== torn at the pterion
+- Cavernous sinus, nerve inside the sinus itself: ==VI== (first affected), beside the internal carotid
+- Vernet syndrome: ==IX, X, XI== palsy at the jugular foramen
+- Cribriform plate fracture: ==anosmia and CSF rhinorrhoea==
+
+# Acid-base interpretation
+subject: Physiology
+## Normal values
+- Arterial pH: ==7.35 to 7.45==
+- PaCO2: ==35 to 45 mmHg==
+- Bicarbonate: ==22 to 26 mEq/L==
+- Anion gap: ==Na - (Cl + HCO3)==, normal about 8 to 12
+## Compensation
+- Metabolic acidosis, Winter formula: expected PaCO2 = ==1.5 x HCO3 + 8 (plus or minus 2)==
+- Metabolic alkalosis: PaCO2 rises about ==0.7 mmHg per 1 mEq/L rise in HCO3==
+- Acute respiratory acidosis: HCO3 rises ==1 per 10 mmHg== rise in PaCO2
+- Chronic respiratory acidosis: HCO3 rises ==about 4 per 10 mmHg== rise in PaCO2
+- Low albumin: add ==2.5 to the anion gap for each 1 g/dL fall in albumin==
+## Causes
+- High gap acidosis: ==lactate, ketones, uraemia, methanol, ethylene glycol, salicylate==
+- Normal gap acidosis: ==diarrhoea and renal tubular acidosis==
+- Saline-responsive alkalosis (urine Cl under 20): ==vomiting, past diuretic use==
+- Salicylate poisoning: ==respiratory alkalosis with high gap metabolic acidosis==
+flow: Reading an ABG
+Check pH
+  Below 7.35 -> Acidaemia
+    Which value explains it?
+      PaCO2 high -> Respiratory acidosis
+        Acute or chronic? Check HCO3 rise
+      HCO3 low -> Metabolic acidosis
+        Calculate anion gap
+        Apply Winter formula
+  Above 7.45 -> Alkalaemia
+    Which value explains it?
+      PaCO2 low -> Respiratory alkalosis
+      HCO3 high -> Metabolic alkalosis
+        Check urine chloride
+Compensation not as expected? Suspect a mixed disorder
+
+# Nephron transport and diuretics
+subject: Physiology
+## Segments
+- Proximal tubule: reabsorbs ==about 65% of sodium and water and nearly all glucose==
+- Thick ascending limb: ==Na-K-2Cl== cotransporter; impermeable to water
+- Distal convoluted tubule: ==Na-Cl== cotransporter; PTH-driven calcium reabsorption
+- Collecting duct principal cell: ==ENaC and aquaporin 2==
+- Collecting duct alpha-intercalated cell: secretes ==H+==
+## Genetic mimics
+- Bartter syndrome behaves like ==loop diuretic== use; urine calcium high
+- Gitelman syndrome behaves like ==thiazide== use; urine calcium ==low==, magnesium low
+- Liddle syndrome: ==ENaC gain of function==; hypertension, hypokalaemia, low aldosterone; treat with ==amiloride==
+## Clearance
+- GFR measured by ==inulin== clearance; estimated clinically with creatinine
+- Renal plasma flow estimated by ==PAH== clearance
+- Filtration fraction: ==GFR / RPF==, about 20%
+
+# Lysosomal and glycogen storage diseases
+subject: Biochemistry
+## Sphingolipidoses
+- Tay-Sachs: ==hexosaminidase A==; cherry red spot, ==no hepatosplenomegaly==
+- Niemann-Pick A and B: ==sphingomyelinase==; cherry red spot with ==hepatosplenomegaly==
+- Gaucher: ==glucocerebrosidase==; crumpled tissue paper cells, Erlenmeyer flask femur
+- Krabbe: ==galactocerebrosidase==; globoid cells
+- Fabry: ==alpha-galactosidase A==; X-linked, angiokeratomas, neuropathic pain
+- Metachromatic leukodystrophy: ==arylsulfatase A==
+## Mucopolysaccharidoses
+- Hurler: ==alpha-L-iduronidase==; corneal clouding present
+- Hunter: ==iduronate sulfatase==; ==X-linked, clear cornea==
+## Glycogen storage
+- Type I von Gierke: ==glucose-6-phosphatase==; fasting hypoglycaemia, lactate and uric acid high
+- Type II Pompe: ==acid alpha-glucosidase (acid maltase)==; cardiomegaly
+- Type III Cori: ==debranching enzyme==
+- Type IV Andersen: ==branching enzyme==
+- Type V McArdle: ==muscle phosphorylase==; cramps, second wind
+- Type VI Hers: ==liver phosphorylase==
+
+# Vitamins: deficiency at a glance
+subject: Biochemistry
+## Water soluble
+- B1 thiamine: ==beriberi, Wernicke-Korsakoff==; test ==erythrocyte transketolase activity==
+- B2 riboflavin: ==angular stomatitis, corneal vascularisation==; test erythrocyte glutathione reductase
+- B3 niacin: ==pellagra== (dermatitis, diarrhoea, dementia); also in Hartnup and carcinoid
+- B6 pyridoxine: ==peripheral neuropathy, sideroblastic anaemia, seizures==; caused by isoniazid
+- B7 biotin: ==carboxylase reactions== fail; raw egg white (avidin)
+- B12 vs folate: ==methylmalonic acid is raised only in B12 deficiency==
+- Vitamin C: ==prolyl and lysyl hydroxylation of collagen== fails; scurvy
+## Fat soluble
+- Vitamin A: first symptom ==night blindness==, first sign ==conjunctival xerosis==
+- Vitamin D: ==rickets and osteomalacia==; low phosphate, raised ALP
+- Vitamin E: ==haemolysis and posterior column signs==
+- Vitamin K: gamma-carboxylation of ==factors II, VII, IX, X, proteins C and S==
+## Always remember
+- Give thiamine ==before or with glucose== in a malnourished or alcoholic patient
+
+# Approach to anaemia
+subject: Pathology
+## Microcytic (MCV below 80)
+- Iron deficiency: ferritin ==low==, TIBC ==high==, RDW high
+- Anaemia of chronic disease: ferritin ==normal or high==, TIBC ==low==; driven by hepcidin
+- Beta thalassaemia trait: HbA2 ==above 3.5%==; Mentzer index ==below 13==
+- Sideroblastic: ==ring sideroblasts==, iron and ferritin high
+## Normocytic
+- Haemolysis markers: ==LDH and indirect bilirubin up, haptoglobin down, reticulocytes up==
+- Hereditary spherocytosis: ==ankyrin== defect most common; MCHC raised; ==EMA binding== test
+- G6PD deficiency: ==Heinz bodies and bite cells==; X-linked
+- PNH: ==PIGA== mutation; CD55 and CD59 absent on ==flow cytometry==
+- Sickle cell: beta-globin ==glutamic acid to valine at position 6==
+## Macrocytic
+- Megaloblastic smear: ==hypersegmented neutrophils and macro-ovalocytes==
+- Non-megaloblastic causes: ==alcohol, liver disease, hypothyroidism==
+flow: Anaemia work-up
+Low haemoglobin
+Check MCV
+  Below 80 -> Microcytic
+    Ferritin
+      Low -> Iron deficiency
+        Look for the source of blood loss
+      Normal or high -> Iron studies and HPLC
+        Chronic disease, thalassaemia, sideroblastic
+  80 to 100 -> Normocytic
+    Reticulocyte count
+      High -> Haemolysis or acute bleed
+        Coombs test and smear
+      Low -> Marrow problem, CKD, early deficiency
+  Above 100 -> Macrocytic
+    Smear, B12 and folate
+
+# Glomerular disease
+subject: Pathology
+## Nephrotic
+- Definition: proteinuria ==above 3.5 g/day==, low albumin, oedema, hyperlipidaemia
+- Minimal change: commonest in ==children==; EM shows ==podocyte foot process effacement==; steroid responsive
+- FSGS associations: ==HIV, heroin, obesity, sickle cell==
+- Membranous: ==anti-PLA2R== antibody; ==spike and dome==; highest risk of renal vein thrombosis
+- Diabetic nephropathy: ==Kimmelstiel-Wilson nodules==
+- Amyloid: ==apple green birefringence== with Congo red under polarised light
+## Nephritic
+- Post-streptococcal GN: ==subepithelial humps==; low C3 recovering by ==6 to 8 weeks==
+- IgA nephropathy: haematuria ==within days== of a sore throat; ==mesangial IgA==
+- Goodpasture: ==linear IgG==; antibody to type IV collagen alpha-3 chain
+- Alport: ==type IV collagen== defect; deafness and ==anterior lenticonus==
+- RPGN: ==crescents== made of parietal epithelial cells, macrophages and fibrin
+## Low complement
+- GN with low C3: ==PSGN, lupus nephritis, MPGN, endocarditis, cryoglobulinaemia==
+
+# Gram-positive cocci and key bacteria
+subject: Microbiology
+## Gram-positive cocci
+- Staph aureus: ==coagulase positive==, mannitol fermenter
+- Staph saprophyticus: novobiocin ==resistant==; UTI in young women
+- Staph epidermidis: novobiocin ==sensitive==; prosthetic device infection
+- Strep pyogenes: bacitracin ==sensitive==, PYR positive
+- Strep agalactiae: ==CAMP test and hippurate hydrolysis== positive
+- Pneumococcus: optochin ==sensitive==, ==bile soluble==
+## Culture media
+- Corynebacterium diphtheriae: ==Loeffler serum slope (fast), potassium tellurite (selective)==
+- Neisseria gonorrhoeae: ==Thayer-Martin==
+- Vibrio cholerae: ==TCBS==, yellow colonies
+- Bordetella pertussis: ==Regan-Lowe or Bordet-Gengou==
+- Legionella: ==BCYE agar==
+- Leptospira: ==EMJH medium==
+- Mycobacterium tuberculosis: ==Lowenstein-Jensen (solid), MGIT (liquid)==
+flow: Gram-positive cocci
+Catalase test
+  Positive -> Staphylococcus
+    Coagulase
+      Positive -> S. aureus
+      Negative -> Novobiocin
+        Resistant -> S. saprophyticus
+        Sensitive -> S. epidermidis
+  Negative -> Streptococcus or Enterococcus
+    Haemolysis
+      Alpha -> Optochin
+        Sensitive -> Pneumococcus
+        Resistant -> Viridans group
+      Beta -> Bacitracin
+        Sensitive -> S. pyogenes
+        Resistant -> S. agalactiae
+      Gamma -> Growth in 6.5% NaCl
+        Grows -> Enterococcus
+
+# Malaria and tropical fevers
+subject: Microbiology
+## Malaria species
+- P. falciparum: ==banana-shaped gametocytes, multiple rings per cell, Maurer clefts==
+- P. vivax: ==enlarged red cell, Schuffner dots, amoeboid trophozoite==
+- Relapse from liver hypnozoites: ==P. vivax and P. ovale==
+- Duffy antigen needed by: ==P. vivax==
+- P. malariae: ==band forms, 72-hour fever, nephrotic syndrome==
+## Treatment in India
+- Vivax: ==chloroquine 3 days + primaquine 14 days== after G6PD check
+- Falciparum: ==ACT + single dose primaquine==; ==artemether-lumefantrine in the North-East==
+- Severe malaria: ==IV artesunate==
+## Other fevers
+- Dengue: ==NS1 antigen in the first 5 days==, IgM later
+- Scrub typhus: ==Orientia tsutsugamushi==, chigger mite, ==eschar==; doxycycline
+- Leptospirosis: gold standard ==microscopic agglutination test==
+- Enteric fever: blood culture best in the ==first week==
+- Kala-azar: ==rK39== rapid test; treat with ==liposomal amphotericin B==
+check: National drug policy for malaria and kala-azar is updated from time to time. Confirm on the NCVBDC site.
+
+# Antidotes and poisons
+subject: Pharmacology
+## Antidotes
+- Paracetamol: ==N-acetylcysteine==; plot level on the nomogram from 4 hours
+- Organophosphate: ==atropine, then pralidoxime==; atropinise until ==chest secretions clear==
+- Opioid: ==naloxone==
+- Benzodiazepine: ==flumazenil==; risk of seizures
+- Methanol and ethylene glycol: ==fomepizole== or ethanol
+- Iron: ==desferrioxamine==
+- Lead with encephalopathy: ==dimercaprol + calcium EDTA==
+- Cyanide: ==hydroxocobalamin==
+- Methaemoglobinaemia: ==methylene blue==; avoid in G6PD deficiency
+- Beta-blocker overdose: ==glucagon==
+- Heparin: ==protamine==
+- Warfarin with major bleed: ==prothrombin complex concentrate + vitamin K==
+- Dabigatran: ==idarucizumab==
+- Digoxin: ==digoxin-specific Fab==
+- Tricyclics with wide QRS: ==sodium bicarbonate==
+- Magnesium: ==calcium gluconate==
+flow: Organophosphate poisoning
+Protect staff, remove clothes, wash skin
+Airway and oxygen
+Atropine IV
+Reassess every 5 minutes
+  Chest still wet or bradycardia -> Double the atropine dose
+    Repeat until lungs are clear
+  Chest clear, HR above 80 -> Start atropine infusion
+Pralidoxime
+Watch for intermediate syndrome at 24 to 96 hours
+
+# Autonomic drugs and side effects
+subject: Pharmacology
+## Receptors
+- Alpha-1: ==Gq==; vasoconstriction, mydriasis
+- Alpha-2: ==Gi==; less noradrenaline release
+- Beta-1 and beta-2: ==Gs==
+- Muscarinic M1, M3: ==Gq==; M2: ==Gi==
+- Nicotinic: ==ligand-gated ion channel==
+## Drug of choice
+- Anaphylaxis: ==adrenaline IM 0.5 mg of 1:1000== in adults, anterolateral thigh
+- Septic shock vasopressor: ==noradrenaline==
+- Myasthenia gravis, symptomatic: ==pyridostigmine==
+- Phaeochromocytoma before surgery: ==alpha blockade first, then beta blockade==
+## Classic adverse effects
+- Amiodarone: ==thyroid dysfunction, pulmonary fibrosis, corneal deposits==
+- ACE inhibitor: ==dry cough and angioedema== from bradykinin
+- Clozapine: ==agranulocytosis==
+- Ethambutol: ==optic neuritis, red-green colour loss==
+- Bleomycin: ==pulmonary fibrosis==
+- Doxorubicin: ==dilated cardiomyopathy==; prevented by dexrazoxane
+- Cisplatin: ==nephrotoxicity and ototoxicity==
+- Vincristine: ==peripheral neuropathy==
+- Cyclophosphamide: ==haemorrhagic cystitis==; prevented by mesna

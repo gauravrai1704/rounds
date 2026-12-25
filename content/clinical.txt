@@ -1,0 +1,400 @@
+# Adult cardiac arrest
+subject: Medicine
+## CPR quality
+- Rate: ==100 to 120 per minute==; depth: ==5 to 6 cm==
+- Ratio without advanced airway: ==30:2==
+- With advanced airway: ==1 breath every 6 seconds==, continuous compressions
+- Low quality CPR clue: ETCO2 ==below 10 mmHg==
+## Drugs
+- Adrenaline: ==1 mg IV/IO every 3 to 5 minutes==
+- Amiodarone: ==300 mg first, 150 mg second==; for refractory VF or pulseless VT
+- Lidocaine alternative: ==1 to 1.5 mg/kg==
+- Torsades: ==magnesium sulphate==
+## Rhythms
+- Shockable: ==VF and pulseless VT==
+- Non-shockable: ==asystole and PEA==
+- Non-shockable rhythm: give adrenaline ==as soon as possible==
+## Reversible causes
+- Five Hs: ==hypoxia, hypovolaemia, hydrogen ion, hypo/hyperkalaemia, hypothermia==
+- Five Ts: ==tension pneumothorax, tamponade, toxins, pulmonary thrombosis, coronary thrombosis==
+flow: Cardiac arrest
+No response, no normal breathing, no pulse in 10 seconds
+Start CPR, oxygen, attach monitor
+Shockable rhythm?
+  Yes: VF or pVT -> Shock
+    CPR 2 minutes, IV/IO access
+    Still shockable? Shock again
+    Adrenaline every 3 to 5 minutes
+    Next: amiodarone or lidocaine
+  No: asystole or PEA -> Adrenaline now
+    CPR 2 minutes
+    Repeat adrenaline every 3 to 5 minutes
+Treat Hs and Ts, recheck rhythm every 2 minutes
+Pulse back? Start post-arrest care
+check: Based on the AHA adult algorithm (2025). Local hospital protocol comes first on the ward.
+
+# STEMI and acute coronary syndrome
+subject: Medicine
+## ECG localisation
+- Anterior: ==V1 to V4==, ==LAD==
+- Inferior: ==II, III, aVF==, usually ==right coronary artery==
+- Lateral: ==I, aVL, V5, V6==, ==left circumflex==
+- Posterior: ==ST depression and tall R in V1 to V3==; confirm with V7 to V9
+- Right ventricular infarct: ST elevation in ==V4R==; avoid ==nitrates==
+## Time targets
+- Primary PCI: within ==120 minutes== of first medical contact, otherwise fibrinolysis
+- Door to needle: ==30 minutes==
+- Fibrinolysis window: ==12 hours== from symptom onset
+## Complications by time
+- First 24 hours: ==ventricular arrhythmia== is the commonest cause of death
+- Days 3 to 5 or so: ==papillary muscle, septal or free wall rupture==
+- Weeks later: ==Dressler syndrome==
+## Biomarkers
+- Best marker of re-infarction: ==CK-MB== (falls by 48 to 72 hours)
+- Most specific marker: ==cardiac troponin==
+flow: Chest pain, suspected ACS
+Aspirin 300 mg chewed
+ECG within 10 minutes
+  ST elevation -> STEMI
+    PCI possible within 120 minutes?
+      Yes -> Primary PCI
+      No -> Fibrinolysis within 30 minutes
+        Transfer; angiography at 2 to 24 hours
+  No ST elevation -> High-sensitivity troponin
+    Raised -> NSTEMI
+      Anticoagulate; early angiography by risk
+    Normal on repeat -> Unstable angina or other cause
+
+# Diabetic ketoacidosis
+subject: Medicine
+## Diagnosis
+- Triad: ==raised glucose or known diabetes, ketones, metabolic acidosis (pH under 7.3, HCO3 under 18)==
+- Main ketone in DKA: ==beta-hydroxybutyrate==; not detected by the urine nitroprusside test
+- HHS differs by: ==glucose above 600 mg/dL, high osmolality, little ketosis==
+## Treatment
+- First step: ==0.9% saline==, about 1 to 1.5 L in the first hour
+- Insulin: ==0.1 U/kg/hour== regular insulin IV
+- Hold insulin if potassium is ==below 3.5 mEq/L== (3.3 in older texts)
+- Add dextrose when glucose reaches about ==250 mg/dL==
+- Bicarbonate only if pH is ==below 7.0== (6.9 in older texts)
+## Watch for
+- Most feared complication in children: ==cerebral oedema==
+- Stop IV insulin: ==1 to 2 hours after== the first subcutaneous basal dose
+- Resolution is judged by: ==pH, bicarbonate and ketones==, not glucose alone
+flow: DKA in adults
+Confirm glucose, ketones, venous gas, potassium
+0.9% saline 1 to 1.5 L in the first hour
+Check potassium
+  Below 3.5 -> Replace potassium first
+    Delay insulin
+  3.5 to 5.0 -> Start insulin 0.1 U/kg/h
+    Add 10 to 20 mEq/L potassium to fluids
+  Above 5.0 -> Start insulin 0.1 U/kg/h
+    Recheck potassium every 2 hours
+Glucose about 250: add 5% dextrose
+Ketosis resolved: overlap subcutaneous insulin
+
+# Tuberculosis under NTEP
+subject: Medicine
+## Diagnosis
+- First test for presumptive TB: ==NAAT (CBNAAT or Truenat)==
+- NAAT also detects: ==rifampicin resistance (rpoB)==
+- Tubercular pleural effusion: ==lymphocytic exudate, ADA above 40 U/L==
+## Drug-sensitive regimen
+- Regimen: ==2 HRZE + 4 HRE==, daily, weight-band fixed dose
+- TB meningitis: total ==9 to 12 months==, with ==steroids==
+- Household contacts: ==TB preventive treatment== after ruling out active TB
+## Drug-resistant TB
+- MDR: resistant to ==isoniazid and rifampicin==
+- BPaLM: ==bedaquiline, pretomanid, linezolid, moxifloxacin== for about 6 months, age ==14 years and above==
+- Pre-XDR: MDR/RR plus ==any fluoroquinolone== resistance
+- XDR: pre-XDR plus ==bedaquiline or linezolid== resistance
+## Adverse effects
+- Isoniazid: ==peripheral neuropathy, hepatitis==; give pyridoxine
+- Rifampicin: ==orange secretions, enzyme induction==
+- Pyrazinamide: ==hyperuricaemia, most hepatotoxic==
+- Ethambutol: ==optic neuritis==
+- Linezolid: ==myelosuppression, neuropathy==
+- Bedaquiline: ==QT prolongation==
+check: National guidelines for drug-resistant TB were revised in November 2024. Check the Central TB Division site for updates.
+
+# Stroke
+subject: Medicine
+## Territories
+- MCA: ==face and arm weaker than leg==; aphasia if dominant side
+- ACA: ==leg weaker than arm==
+- PCA: ==homonymous hemianopia with macular sparing==
+- Lateral medullary (Wallenberg): ==PICA or vertebral artery==; crossed sensory loss, Horner, ==no limb weakness==
+- Weber syndrome: ==ipsilateral III palsy, contralateral hemiplegia==
+- Pure motor lacune: ==posterior limb of internal capsule==
+## Acute management
+- First investigation: ==non-contrast CT head==
+- Thrombolysis window: ==4.5 hours==
+- BP limit before thrombolysis: ==below 185/110==
+- Mechanical thrombectomy, large vessel: up to ==24 hours== in selected patients
+- BP limit if not thrombolysed: treat above ==220/120==
+## Haemorrhage
+- Commonest site of hypertensive bleed: ==putamen==
+- Subarachnoid haemorrhage: ==thunderclap headache==; ==nimodipine== for vasospasm
+flow: Suspected acute stroke
+Check glucose, note last-known-well time
+Non-contrast CT head
+  Bleed -> Haemorrhagic stroke
+    Control BP, reverse anticoagulation
+    Neurosurgical opinion
+  No bleed -> Ischaemic stroke
+    Within 4.5 hours?
+      Yes -> Thrombolysis if BP below 185/110
+        CT angiogram for large vessel occlusion
+      No -> CT angiogram and perfusion
+        Thrombectomy up to 24 hours if suitable
+Swallow test before anything by mouth
+
+# Trauma primary survey and shock
+subject: Surgery
+## Primary survey
+- Order: ==airway with C-spine, breathing, circulation, disability, exposure==
+- Catastrophic limb bleeding: ==control first==, before airway
+- Definitive airway if GCS is ==8 or less==
+- Tension pneumothorax: ==clinical diagnosis==; decompress at ==4th or 5th space, just anterior to the midaxillary line== in adults
+- Massive haemothorax: ==over 1500 mL at once, or over 200 mL/hour==
+- Tamponade (Beck triad): ==hypotension, raised JVP, muffled heart sounds==
+## Haemorrhagic shock classes
+- Class I: ==under 15%== blood loss
+- Class II: ==15 to 30%==; tachycardia, narrow pulse pressure
+- Class III: ==31 to 40%==; ==BP falls==
+- Class IV: ==over 40%==
+- Tranexamic acid: within ==3 hours== of injury
+## GCS
+- Components: ==eye 4, verbal 5, motor 6==; lowest total ==3==
+- Decorticate (abnormal flexion): motor ==3==; decerebrate: motor ==2==
+flow: Blunt abdominal trauma
+Primary survey and FAST
+  Haemodynamically unstable -> FAST result
+    Free fluid -> Emergency laparotomy
+    No fluid -> Look for other bleeding
+      Chest, pelvis, long bones
+  Stable -> Contrast CT abdomen
+    Solid organ injury -> Often conservative
+    Bowel perforation -> Laparotomy
+
+# Burns
+subject: Surgery
+## Area
+- Rule of nines, adult: ==head 9, each arm 9, each leg 18, front trunk 18, back trunk 18, perineum 1==
+- Child: use the ==Lund and Browder== chart
+- Patient's palm with fingers: ==1%==
+- Do not count: ==superficial (first degree)== burns
+## Fluids
+- Parkland formula: ==4 mL x kg x % TBSA== of Ringer lactate in 24 hours
+- Timing: ==half in the first 8 hours from the time of burn==
+- Best guide to resuscitation: ==urine output 0.5 mL/kg/hour== in adults, 1 mL/kg/hour in small children
+## Depth
+- Superficial partial: ==painful, blisters, blanches==
+- Full thickness: ==painless, leathery, does not blanch==
+## Complications
+- Curling ulcer: ==stress ulcer in burns==
+- Circumferential chest or limb burn: ==escharotomy==
+- Marjolin ulcer: ==squamous cell carcinoma in an old scar==
+- Commonest organism in burn wound sepsis: ==Pseudomonas==
+- Silver sulfadiazine side effect: ==neutropenia==; mafenide: ==metabolic acidosis==
+
+# Thyroid nodule and cancer
+subject: Surgery
+## Work-up
+- First test: ==TSH==, then ultrasound
+- FNAC cannot distinguish: ==follicular adenoma from carcinoma==
+## Cancers
+- Papillary: commonest; ==Orphan Annie nuclei, psammoma bodies==; spreads by ==lymphatics==
+- Follicular: spreads by ==blood== to bone and lung
+- Medullary: from ==parafollicular C cells==; ==calcitonin==, amyloid stroma; ==RET==
+- Anaplastic: ==elderly, rapidly growing==; worst prognosis
+- MEN 2A: ==medullary thyroid cancer, phaeochromocytoma, parathyroid hyperplasia==
+- MEN 2B: ==medullary cancer, phaeochromocytoma, mucosal neuromas, marfanoid habit==
+- Before operating on medullary cancer: ==rule out phaeochromocytoma==
+## After thyroidectomy
+- Commonest complication: ==hypocalcaemia==, usually transient
+- Tense neck and stridor in the first hours: ==haematoma; open the wound at once==
+- One recurrent laryngeal nerve cut: ==hoarseness==; external laryngeal nerve: ==loss of high pitch==
+flow: Thyroid nodule
+TSH and neck ultrasound
+  TSH low -> Radionuclide scan
+    Hot nodule -> Treat hyperthyroidism
+    Cold nodule -> FNAC
+  TSH normal or high -> Suspicious on ultrasound or large enough?
+    No -> Follow with ultrasound
+    Yes -> FNAC (Bethesda)
+      II, benign -> Follow up
+      III or IV -> Repeat FNAC, molecular test or lobectomy
+      V or VI -> Surgery
+
+# Postpartum haemorrhage
+subject: Obstetrics and Gynaecology
+## Definition and causes
+- Traditional: ==500 mL or more== after vaginal birth
+- WHO 2025: act at ==300 mL with any abnormal vital sign==, or at 500 mL
+- Four Ts: ==tone, trauma, tissue, thrombin==; commonest is ==tone (atony)==
+- Secondary PPH: ==24 hours to 12 weeks== (6 weeks in older texts); commonly retained bits or infection
+## Prevention
+- Active management: ==oxytocin 10 IU IM==, controlled cord traction, uterine tone check
+- Heat-stable option: ==carbetocin==
+## Drugs
+- Tranexamic acid: ==1 g IV within 3 hours== of birth
+- Methylergometrine contraindicated in: ==hypertension, heart disease==
+- Carboprost contraindicated in: ==asthma==; maximum 8 doses of 250 mcg
+## Surgery
+- Compression suture: ==B-Lynch==
+- Stepwise vessel ligation: ==uterine, then ovarian, then internal iliac (anterior division)==
+- Uterine inversion: ==reposition first, before removing the placenta==
+flow: Managing PPH
+Call for help, two wide-bore cannulae, cross-match
+Uterine massage, oxytocin, tranexamic acid, IV fluids, examine the tract
+Uterus soft?
+  Yes: atony -> Add ergometrine, carboprost or misoprostol
+    Bimanual compression
+    Balloon tamponade
+    B-Lynch, vessel ligation
+    Hysterectomy as last resort
+  No: uterus firm -> Look for trauma or tissue
+    Repair tears
+    Remove retained placenta
+    Check clotting
+check: The 300 mL trigger is from the WHO, FIGO and ICM guideline of October 2025. Many textbooks and past papers use 500 mL.
+
+# Hypertension in pregnancy
+subject: Obstetrics and Gynaecology
+## Definitions
+- Gestational hypertension: BP ==140/90 or more after 20 weeks==, no proteinuria
+- Pre-eclampsia: hypertension plus ==proteinuria (300 mg/24 h) or end-organ dysfunction==
+- Severe range BP: ==160/110 or more==
+- HELLP: ==haemolysis, elevated liver enzymes, low platelets==
+## Drugs
+- Safe long-term: ==labetalol, methyldopa, nifedipine==
+- Contraindicated: ==ACE inhibitors and ARBs==
+- Prevention in high risk: ==low-dose aspirin before 16 weeks==
+## Magnesium sulphate
+- Pritchard loading: ==4 g IV + 10 g IM== (5 g each buttock); maintenance ==5 g IM every 4 hours==
+- Therapeutic level: ==4 to 7 mEq/L==
+- First sign of toxicity: ==loss of patellar reflex==
+- Before each dose check: ==knee jerk, respiratory rate above 12, urine over 30 mL/h==
+- Antidote: ==calcium gluconate 1 g IV==
+- Continue for ==24 hours after delivery or last seizure==, whichever is later
+## Delivery timing
+- Without severe features: ==37 weeks==
+- With severe features: ==34 weeks==
+- Eclampsia: ==stabilise, then deliver== regardless of gestation
+flow: BP 140/90 or more in pregnancy
+Gestation
+  Before 20 weeks -> Chronic hypertension
+    Consider molar pregnancy
+  After 20 weeks -> Protein or organ involvement?
+    No -> Gestational hypertension
+      Monitor; deliver from 37 weeks
+    Yes -> Pre-eclampsia
+      Severe features?
+        No -> Monitor, deliver at 37 weeks
+        Yes -> Magnesium sulphate + control BP
+          Deliver at 34 weeks, sooner if unstable
+
+# Contraception and early pregnancy
+subject: Obstetrics and Gynaecology
+## Contraception
+- Copper IUD works mainly by: ==spermicidal inflammatory effect==
+- Most effective emergency contraception: ==copper IUD within 5 days==
+- Levonorgestrel emergency dose: ==1.5 mg within 72 hours==
+- Combined pill contraindicated in: ==migraine with aura, past thrombosis, smoker over 35, breast cancer==
+- DMPA (Antara): ==150 mg IM every 3 months==
+- Chhaya: ==centchroman (ormeloxifene)==, non-steroidal
+## Early pregnancy
+- Ectopic, commonest site: ==ampulla==
+- Medical treatment of ectopic: ==methotrexate== if stable and unruptured
+- Complete mole: ==46,XX, all paternal==, no fetal parts, p57 ==negative==
+- Partial mole: ==69,XXY triploid==, fetal parts present
+- MTP limit in India: up to ==20 weeks== with one doctor; ==20 to 24 weeks== with two, for listed categories
+## Labour
+- Active labour starts at: ==5 cm== (WHO)
+- Bishop score: ==dilatation, effacement, station, consistency, position==
+- Shoulder dystocia, first step: ==McRoberts manoeuvre==
+
+# Neonatal resuscitation
+subject: Paediatrics
+## First minute
+- Ask: ==term? tone? breathing or crying?==
+- Cord clamping if baby is vigorous: delay ==60 seconds or more==
+- Most important step: ==ventilation of the lungs==
+- Best sign that ventilation works: ==rising heart rate==
+## Numbers
+- Start PPV when: ==gasping or apnoeic, or HR below 100==
+- PPV rate: ==40 to 60 breaths per minute== (30 to 60 accepted)
+- Term baby starts with: ==21% oxygen==
+- Chest compressions when: HR ==below 60 after 30 seconds of effective ventilation==
+- Compression to breath ratio: ==3:1== (90 compressions, 30 breaths)
+- Adrenaline IV: ==0.01 to 0.03 mg/kg of 1:10,000==
+- Target SpO2 at 5 minutes: about ==80 to 85%==
+## Special cases
+- Meconium, non-vigorous baby: ==no routine tracheal suction==
+- Diaphragmatic hernia: ==intubate; avoid bag and mask==
+- Therapeutic cooling for HIE: start within ==6 hours==, ==33 to 34 C for 72 hours==
+flow: Newborn at birth
+Term, good tone, breathing or crying?
+  Yes -> Stay with mother
+    Delayed cord clamping, warmth, breastfeed
+  No -> Warm, dry, position, stimulate
+    Apnoea, gasping or HR below 100?
+      No -> Observe; CPAP if laboured breathing
+      Yes -> PPV with SpO2 monitor
+        Chest not moving? Correct mask and airway
+        HR below 60 after 30 seconds of good PPV
+        Intubate, compressions 3:1, 100% oxygen
+        HR still below 60: IV adrenaline
+check: Cord clamping advice follows the 2025 AHA/AAP update (earlier advice was at least 30 seconds).
+
+# Developmental milestones
+subject: Paediatrics
+## Gross motor
+- Neck holding: ==3 months== (complete by 4 to 5)
+- Sits with support: ==6 months==; without support: ==8 months==
+- Stands with support: ==9 months==; walks alone: ==12 to 15 months==
+- Runs: ==18 months==
+- Climbs stairs, two feet per step: ==2 years==; one foot per step going up: ==3 years==
+- Rides tricycle: ==3 years==; hops: ==4 years==; skips: ==5 years==
+## Fine motor
+- Bidextrous reach: ==4 months==; palmar grasp and transfer: ==6 to 7 months==
+- Pincer grasp: immature ==9 months==, mature ==12 months==
+- Copies circle: ==3 years==; cross: ==4 years==; square: ==4 years or a little later==; triangle: ==5 years==
+## Social and language
+- Social smile: ==2 months==
+- Recognises mother: ==3 months==; stranger anxiety: ==6 to 7 months==
+- Waves bye-bye: ==9 months==
+- Monosyllables: ==6 months==; bisyllables: ==9 months==
+- Two-word phrases: ==2 years==
+- Knows full name and gender: ==3 years==
+## Growth
+- Birth weight doubles by ==5 months==, triples by ==1 year==, quadruples by ==2 years==
+- Length at birth ==50 cm==, at 1 year ==75 cm==, doubles by ==4 years==
+
+# Congenital heart disease
+subject: Paediatrics
+## Acyanotic
+- Commonest congenital heart lesion: ==VSD==
+- ASD: ==wide fixed split S2==
+- PDA: ==continuous machinery murmur, bounding pulses==; close with ==indomethacin or ibuprofen== in preterms
+- Coarctation: ==radio-femoral delay, rib notching==; linked to Turner syndrome
+## Cyanotic
+- Tetralogy of Fallot: ==VSD, overriding aorta, RV outflow obstruction, RV hypertrophy==; ==boot-shaped heart==
+- Transposition: cyanosis on ==day 1==; ==egg on a string==
+- TAPVC, supracardiac: ==snowman or figure of 8==
+- Ebstein: ==box-shaped heart==; maternal ==lithium==
+- Tricuspid atresia: cyanosis with ==left axis deviation==
+## Emergencies
+- Duct-dependent lesion: start ==prostaglandin E1==
+- Tet spell: ==knee-chest position, oxygen, morphine, fluids, propranolol==
+flow: Cyanotic newborn
+Hyperoxia test: 100% oxygen for 10 minutes
+  PaO2 rises above 150 -> Lung disease likely
+  PaO2 stays below 100 -> Cyanotic heart disease
+    Start prostaglandin E1 if duct-dependent lesion suspected
+    Chest X-ray lung markings
+      Reduced -> TOF, tricuspid atresia, pulmonary atresia, Ebstein
+      Increased -> TGA, truncus, TAPVC
+    Echocardiography confirms

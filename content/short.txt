@@ -1,0 +1,198 @@
+# Fractures and named injuries
+subject: Orthopaedics
+## Upper limb
+- Colles: ==distal radius, dorsal displacement==; dinner fork deformity
+- Smith: ==distal radius, volar displacement==
+- Monteggia: ==proximal ulna fracture + radial head dislocation==
+- Galeazzi: ==distal radius fracture + distal radioulnar joint disruption==
+- Scaphoid: ==snuffbox tenderness==; ==avascular necrosis of proximal pole==
+- Supracondylar humerus: late deformity ==cubitus varus (gunstock)==; feared complication ==Volkmann ischaemia==
+- Shoulder dislocation: ==anterior== commonest; seizures and electric shock cause ==posterior==
+## Lower limb
+- Posterior hip dislocation: ==flexed, adducted, internally rotated==; ==sciatic nerve==
+- Anterior hip dislocation: ==abducted, externally rotated==
+- Neck of femur fracture: ==shortened, externally rotated==; risk of ==AVN and non-union==
+- Fibular neck fracture: ==common peroneal nerve==, foot drop
+## Emergencies
+- Compartment syndrome, earliest sign: ==pain on passive stretch==; ==urgent fasciotomy==
+- Fat embolism: ==hypoxia, confusion, petechiae== at 24 to 72 hours
+- Open fracture grading: ==Gustilo-Anderson==
+flow: Fracture neck of femur
+X-ray hip (MRI if X-ray normal but suspicious)
+  Undisplaced -> Internal fixation with screws
+  Displaced -> Age and fitness
+    Young -> Urgent reduction and fixation
+    Elderly, low demand -> Hemiarthroplasty
+    Elderly, active -> Total hip replacement
+
+# Bone tumours and joint disease
+subject: Orthopaedics
+## Bone tumours
+- Osteosarcoma: ==metaphysis==, 10 to 20 years; ==sunray appearance, Codman triangle==
+- Ewing sarcoma: ==diaphysis==; ==onion peel==; ==t(11;22)==
+- Giant cell tumour: ==epiphysis==, 20 to 40 years; ==soap bubble==; denosumab
+- Osteoid osteoma: ==night pain relieved by NSAIDs==; nidus on CT
+- Osteochondroma: ==commonest benign bone tumour==
+- Commonest malignant bone tumour in adults overall: ==metastasis==; commonest primary: ==multiple myeloma==
+## Joint disease
+- Rheumatoid arthritis: ==spares DIP==; ==anti-CCP== most specific
+- Osteoarthritis: ==Heberden (DIP) and Bouchard (PIP) nodes==
+- Gout: ==needle-shaped, negatively birefringent==; pseudogout: ==rhomboid, positively birefringent==
+- Ankylosing spondylitis: ==HLA-B27, bamboo spine==
+## Paediatric hip
+- Perthes: age ==4 to 8 years==
+- Slipped capital femoral epiphysis: ==obese adolescent==, limited internal rotation
+- DDH screening signs: ==Ortolani (reduces), Barlow (dislocates)==
+
+# Blistering diseases and rashes
+subject: Dermatology
+## Blistering
+- Pemphigus vulgaris: antibody to ==desmoglein 3 (and 1)==; ==flaccid== blisters, oral ulcers, Nikolsky ==positive==
+- Immunofluorescence in pemphigus: ==fishnet IgG==
+- Bullous pemphigoid: antibody to ==BP180 and BP230==; ==tense== blisters, Nikolsky ==negative==
+- Dermatitis herpetiformis: ==granular IgA in dermal papillae==; coeliac disease; ==dapsone==
+## Papulosquamous
+- Psoriasis: ==Auspitz sign, Munro microabscesses, silvery scale==
+- Lichen planus: ==purple, pruritic, polygonal papules; Wickham striae==; hepatitis C
+- Pityriasis rosea: ==herald patch, Christmas tree pattern==
+- Tinea versicolor: ==Malassezia==, spaghetti and meatballs on KOH
+## Reactions
+- SJS vs TEN: ==under 10% vs over 30%== of skin detached
+- Erythema multiforme: ==herpes simplex==, target lesions
+- Scabies: ==burrows, finger webs, night itch==; ==permethrin 5%==
+flow: Blisters in an adult
+Biopsy with direct immunofluorescence
+Is the blister flaccid or tense?
+  Flaccid -> Intraepidermal
+    Mouth ulcers, Nikolsky positive
+    Pemphigus vulgaris
+    Steroids + rituximab
+  Tense -> Subepidermal
+    Elderly, itchy, mucosa usually spared -> Bullous pemphigoid
+    Grouped, elbows and knees, gluten link -> Dermatitis herpetiformis
+
+# Leprosy and genital ulcers
+subject: Dermatology
+## Leprosy
+- Tuberculoid: ==few well-defined patches, strong cell immunity, lepromin positive==
+- Lepromatous: ==many symmetrical lesions, leonine facies, lepromin negative==
+- WHO paucibacillary: ==1 to 5 lesions==; multibacillary: ==more than 5==, or nerve involvement, or smear positive
+- MDT drugs: ==rifampicin, dapsone, clofazimine==; PB ==6 months==, MB ==12 months==
+- Type 1 reaction: ==type IV hypersensitivity==, lesions swell, neuritis; ==steroids==
+- Type 2 reaction (ENL): ==type III hypersensitivity==, tender nodules, fever; ==steroids, thalidomide==
+- Commonest nerve involved: ==ulnar==
+## Genital ulcers
+- Syphilis chancre: ==painless, single, indurated==; ==benzathine penicillin==
+- Chancroid: ==painful, soft==, Haemophilus ducreyi; ==school of fish==
+- Herpes: ==grouped painful vesicles==; commonest cause worldwide
+- Donovanosis: ==beefy red, painless, bleeds==; Donovan bodies
+- LGV: ==Chlamydia trachomatis L1 to L3==; ==groove sign==
+flow: Genital ulcer
+Is it painful?
+  Yes -> Vesicles?
+    Yes -> Herpes simplex
+      Aciclovir
+    No -> Chancroid
+      Azithromycin
+  No -> Look at the base
+    Clean, indurated -> Primary syphilis
+      Benzathine penicillin G
+    Beefy, bleeds -> Donovanosis
+      Azithromycin
+    Tiny ulcer, large nodes -> LGV
+      Doxycycline 21 days
+Test for HIV and syphilis, treat partners
+
+# Psychosis and mood disorders
+subject: Psychiatry
+## Timelines
+- Brief psychotic disorder: ==under 1 month==
+- Schizophreniform: ==1 to 6 months==
+- Schizophrenia: DSM-5 ==6 months==; ICD ==1 month==
+- Major depression: ==2 weeks==; mania: ==1 week==; hypomania: ==4 days==
+- Persistent depressive disorder: ==2 years==
+- PTSD: ==over 1 month==; acute stress disorder: ==3 days to 1 month==
+## Schizophrenia
+- Commonest hallucination: ==auditory==, third person
+- Bad prognosis: ==early onset, insidious, negative symptoms, family history==
+- Treatment-resistant: ==clozapine== after ==two== failed drugs
+## Drug effects
+- Acute dystonia: hours to days; ==promethazine or benztropine==
+- Akathisia: ==propranolol==
+- Tardive dyskinesia: months to years; ==VMAT2 inhibitor== (valbenazine)
+- Neuroleptic malignant syndrome: ==rigidity, fever, raised CK==; ==dantrolene, bromocriptine==
+- Serotonin syndrome: ==clonus, hyperreflexia, diarrhoea==; ==cyproheptadine==
+- Lithium range: ==0.6 to 1.2 mEq/L==; toxicity ==above 1.5==
+- Lithium in pregnancy: ==Ebstein anomaly==
+## Substance use
+- Delirium tremens: ==48 to 96 hours== after last drink; ==benzodiazepine + thiamine==
+- Alcohol screening: ==CAGE, AUDIT==
+flow: Psychotic symptoms
+Rule out delirium, drugs, medical illness
+Mood episode present?
+  Yes -> Psychosis only during the mood episode?
+    Yes -> Mood disorder with psychotic features
+    No, 2 weeks of psychosis alone -> Schizoaffective disorder
+  No -> How long?
+    Under 1 month -> Brief psychotic disorder
+    1 to 6 months -> Schizophreniform
+    Over 6 months -> Schizophrenia
+
+# Signs in radiology
+subject: Radiology
+## Chest
+- Pulmonary oedema: ==bat wing opacities, Kerley B lines==
+- Sarcoidosis: ==bilateral hilar lymph nodes==
+- Pulmonary embolism, investigation of choice: ==CT pulmonary angiography==
+- Aspergilloma: ==air crescent sign==
+- Miliary shadows: ==tuberculosis, metastasis, silicosis==
+## Abdomen
+- Duodenal atresia: ==double bubble==
+- Sigmoid volvulus: ==coffee bean sign==
+- Intussusception: ==target sign== on ultrasound; claw sign on enema
+- Pneumoperitoneum: ==gas under the diaphragm==; ==Rigler sign== supine
+- Achalasia: ==bird beak==
+- Crohn: ==string sign of Kantor==; ulcerative colitis: ==lead pipe colon==
+- Hypertrophic pyloric stenosis: ultrasound muscle ==thicker than 3 mm==
+## Neuro
+- Extradural haematoma: ==biconvex, does not cross sutures==
+- Subdural haematoma: ==crescent, crosses sutures==
+- Early infarct, best sequence: ==diffusion-weighted MRI==
+- Neurocysticercosis: ==cyst with a dot (scolex)==
+## Safety
+- No ionising radiation: ==ultrasound and MRI==
+- Most radiosensitive cell in blood: ==lymphocyte==
+
+# Anaesthesia essentials
+subject: Anaesthesia
+## Airway
+- Mallampati I: ==pillars, uvula, soft palate== all visible; IV: ==hard palate only==
+- Surest confirmation of intubation: ==capnography==
+- Rapid sequence agents: ==propofol, ketamine or etomidate + succinylcholine or rocuronium==
+- Fasting: clear fluids ==2 hours==, breast milk ==4 hours==, light meal ==6 hours==
+## Inhaled agents
+- MAC measures: ==potency==; blood-gas coefficient measures ==speed of onset==
+- Smooth induction in children: ==sevoflurane==
+- Fastest on and off, irritant: ==desflurane==
+- Malignant hyperthermia: triggers ==volatile agents, succinylcholine==; ==RYR1==; ==dantrolene==
+## IV agents
+- Ketamine: ==dissociative, bronchodilator, raises BP==; choice in ==shock and asthma==
+- Etomidate: ==heart-stable; adrenal suppression==
+- Propofol: ==antiemetic, day-care surgery==
+- Succinylcholine: avoid in ==hyperkalaemia, late burns, denervation==
+- Rocuronium reversal: ==sugammadex==
+- Cisatracurium: ==Hofmann elimination==, safe in liver and kidney failure
+## Regional
+- Lignocaine maximum: ==about 4.5 mg/kg plain, 7 mg/kg with adrenaline==
+- Most cardiotoxic local anaesthetic: ==bupivacaine==; treat with ==20% lipid emulsion==
+- Post-dural puncture headache: ==worse on sitting up==; ==epidural blood patch==
+flow: Failed intubation in an adult
+Cannot intubate: call for help, keep oxygen going
+Supraglottic airway
+  Ventilation works -> Stop and think
+    Wake the patient, or intubate through the device
+  Ventilation fails -> Face mask ventilation
+    Works -> Wake the patient
+    Fails -> Cannot intubate, cannot oxygenate
+      Emergency front-of-neck access
+      Scalpel cricothyroidotomy
